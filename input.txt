@@ -1,0 +1,3 @@
+101 Erwin_Bro 85 80 90
+102 Budi_Santoso 70 75 65
+103 Siti_Aminah 60 55 50
